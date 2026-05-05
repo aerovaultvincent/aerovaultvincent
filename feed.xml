@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>AEROVAULT</title>
+    <link href="https://aerovaultvincent.github.io/aerovaultvincent/feed.xml" rel="self" />
+    <link href="https://aerovaultvincent.github.io/aerovaultvincent" />
+    <updated>2026-05-05T09:57:04+05:30</updated>
+    <author>
+        <name>Vincent</name>
+    </author>
+    <id>https://aerovaultvincent.github.io/aerovaultvincent</id>
+
+    <entry>
+        <title>MY FIRST WEBSITE</title>
+        <author>
+            <name>Vincent</name>
+        </author>
+        <link href="https://aerovaultvincent.github.io/aerovaultvincent/my-first-website.html"/>
+        <id>https://aerovaultvincent.github.io/aerovaultvincent/my-first-website.html</id>
+
+        <updated>2026-05-05T09:57:04+05:30</updated>
+            <summary type="html">
+                <![CDATA[
+                    Welcome to my website. This is my first post. 05.05.2026
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p><strong><em>Welcome to my website.<br>This is my first post.</em></strong></p>
+<p>05.05.2026</p>
+            ]]>
+        </content>
+    </entry>
+</feed>

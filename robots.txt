@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://aerovaultvincent.github.io/aerovaultvincent/sitemap.xml

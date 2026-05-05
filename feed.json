@@ -1,0 +1,27 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "AEROVAULT",
+    "description": "",
+    "home_page_url": "https://aerovaultvincent.github.io/aerovaultvincent",
+    "feed_url": "https://aerovaultvincent.github.io/aerovaultvincent/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "Vincent"
+    },
+    "items": [
+        {
+            "id": "https://aerovaultvincent.github.io/aerovaultvincent/my-first-website.html",
+            "url": "https://aerovaultvincent.github.io/aerovaultvincent/my-first-website.html",
+            "title": "MY FIRST WEBSITE",
+            "summary": "Welcome to my website. This is my first post. 05.05.2026",
+            "content_html": "<p><strong><em>Welcome to my website.<br>This is my first post.</em></strong></p>\n<p>05.05.2026</p>",
+            "author": {
+                "name": "Vincent"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-05-05T09:57:04+05:30",
+            "date_modified": "2026-05-05T09:57:04+05:30"
+        }
+    ]
+}
